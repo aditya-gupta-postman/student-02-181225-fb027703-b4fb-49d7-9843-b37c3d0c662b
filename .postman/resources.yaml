@@ -5,3 +5,16 @@ workspace:
 localResources:
   specs:
     - ../contract/index.yaml
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+cloudResources:
+  collections:
+    ../postman/collections/UserAPI - Integration Test Suite: 60943260-5b3d6600-2e8d-4b82-82c0-2a9ea477f666
+  environments:
+    ../postman/environments/local.environment.yaml: 60943260-bdae2def-92ec-4a4b-8fb6-74ad9b448f94
+    ../postman/environments/production.environment.yaml: 60943260-41f29518-0bac-4f93-8a70-46c2c0c36c30
+    ../postman/environments/mockEnv.environment.yaml: 60943260-9a8d9b24-100d-4196-9cfe-2cea984b8bd6
+  specs:
+    ../contract/index.yaml: c82e75ef-26c7-465d-a7d6-0aaa5ff3edb2
+  globals:
+    ../postman/globals/workspace.globals.yaml: 82c64ea0-2751-4be9-82ae-ce708136d205
