@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 60c29196-1b04-4c38-9cab-742d1c5b39c0
+
+localResources:
+  specs:
+    - ../contract/index.yaml
