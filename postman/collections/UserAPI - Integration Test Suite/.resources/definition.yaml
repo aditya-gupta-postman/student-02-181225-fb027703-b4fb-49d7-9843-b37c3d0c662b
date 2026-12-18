@@ -1,0 +1,13 @@
+$kind: collection
+description: This is a description me
+variables:
+  baseUrl: /
+  id: ""
+auth:
+  - id: 991ecf91-f79c-42fc-9fe6-51b6c08fa7ed
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key
+      value: "{{apiKey}}"
+      in: header
